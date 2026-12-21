@@ -1,0 +1,7 @@
+# leawolf-hub local ignores (c30e9d)
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+coverage/
+.turbo/
